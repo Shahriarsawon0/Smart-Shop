@@ -1,0 +1,11 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "Smart Shop\\Smart Shop.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]
